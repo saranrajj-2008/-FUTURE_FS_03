@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARUMUGAN CONSTRUCTION | Kumbakonam Builders</title>
+<meta name="description" content="Residential construction, house planning, building work, and real estate development in Kumbakonam, Tamil Nadu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--nav:#1b1e24;--navy:#12161c;--card:#1b2028;--line:#2b323c;--cream:#faf5ee;--beige:#f2eadd;--gold:#d8a73e;--gold2:#e6bd5c;--ink:#1c1f24;--mute:#6b7078;--h:"Space Grotesk",system-ui,sans-serif;--b:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--b);background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+section{padding:88px 0}
+svg{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h1,h2,h3{font-family:var(--h)}
+h2{font-size:clamp(2rem,4.2vw,3.1rem);font-weight:700;line-height:1.1;letter-spacing:-.01em}
+h2 span{display:block;font-weight:300}
+.label{display:flex;gap:10px;align-items:center;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
+.label b{color:var(--ink)}
+.dark .label b{color:var(--gold)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.head p{max-width:300px;color:var(--mute);font-size:.9rem}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;font-weight:700;font-size:.88rem;border:1px solid var(--gold);transition:.2s;cursor:pointer;font-family:var(--b)}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.gold:hover{background:var(--gold2)}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;background:var(--nav);border-bottom:1px solid #262a31}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo i{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--gold);color:var(--gold);font-family:var(--h);font-style:normal;font-size:1.15rem}
+.logo b{display:block;font-family:var(--h);font-size:.95rem;letter-spacing:.02em;line-height:1.1}
+.logo small{display:block;font-size:.58rem;letter-spacing:.04em;color:#c9ccd2}
+nav ul{display:flex;gap:30px;align-items:center}
+nav a{font-size:.82rem;font-weight:600;color:#fff}
+nav a:hover{color:var(--gold2)}
+nav a.q{background:var(--gold);color:var(--ink);padding:11px 18px;display:inline-flex;gap:8px;align-items:center}
+.burger{display:none;background:0;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:100vh;padding:130px 0 80px;display:flex;align-items:center;background:var(--navy);overflow:hidden;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:url(images/hero.jpg) right center/cover no-repeat;opacity:.95}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14181d 0%,rgba(20,24,29,.92) 34%,rgba(20,24,29,.25) 70%,rgba(20,24,29,.1))}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#d9dce0;margin-bottom:20px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(3rem,8.4vw,6.4rem);font-weight:700;line-height:.95;letter-spacing:-.005em}
+.hero h1 em{display:block;font-style:normal;color:var(--gold);font-size:.4em;letter-spacing:.005em;margin:10px 0 36px}
+.hero h2{font-size:clamp(1.4rem,2.5vw,1.85rem);font-weight:500;line-height:1.25;margin-bottom:18px}
+.hero h2 span{font-weight:500;display:inline}
+.hero p.lead{max-width:470px;color:#dfe2e6;font-size:.98rem;margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.trust{display:flex;align-items:center;gap:14px;font-size:.72rem;font-weight:600;flex-wrap:wrap}
+.trust .st{color:var(--gold);letter-spacing:2px}
+.trust hr{width:1px;height:14px;border:0;background:rgba(255,255,255,.5)}
+.trust a{display:flex;gap:6px;align-items:center}
+.trust svg{color:var(--gold)}
+.loc{position:absolute;right:28px;bottom:40px;z-index:1;display:flex;align-items:center;gap:12px;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.loc::before{content:"";width:44px;height:1px;background:rgba(255,255,255,.6)}
+.scroll{position:absolute;right:20px;top:50%;z-index:1;writing-mode:vertical-rl;font-size:.62rem;letter-spacing:.06em;color:#fff}
+
+/* about */
+.about .grid{display:grid;grid-template-columns:1fr 1.02fr;gap:70px;align-items:center}
+.about h2{margin-bottom:34px}
+.about p.a{font-weight:600;font-size:.98rem;margin-bottom:16px;max-width:520px}
+.about p.m{color:var(--mute);font-size:.92rem;margin-bottom:26px;max-width:480px}
+.checks{display:grid;gap:12px;margin-bottom:30px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:.88rem}
+.checks svg{width:18px;height:18px;padding:3px;border:1px solid var(--gold);border-radius:50%;color:var(--gold)}
+.link{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:.85rem;padding-bottom:8px;border-bottom:1px solid var(--gold)}
+.photo{position:relative;padding:0 0 28px 0}
+.photo::before{content:"";position:absolute;left:-28px;top:-18px;width:55%;height:62%;border-top:1px solid var(--gold);border-left:1px solid var(--gold)}
+.photo img{position:relative;width:100%;aspect-ratio:514/437;object-fit:cover}
+.photo .v{position:absolute;right:12px;top:20px;writing-mode:vertical-rl;color:#fff;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.cap{position:absolute;right:-18px;bottom:0;background:var(--cream);padding:14px 22px 14px 14px;display:flex;gap:14px;align-items:center;min-width:220px}
+.cap i{display:grid;place-items:center;width:30px;height:30px;background:var(--navy);color:var(--gold);font-family:var(--h);font-style:normal}
+.cap b{display:block;font-size:.76rem}
+.cap small{font-size:.66rem;color:var(--mute)}
+
+/* services */
+.services{background:var(--beige)}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #e0d6c3;margin-top:48px}
+.svc{position:relative;padding:28px 28px 56px;border-right:1px solid #e0d6c3;border-bottom:1px solid #e0d6c3;min-height:200px;transition:background .2s}
+.svc:nth-child(3n){border-right:0}
+.svc:nth-child(n+4){border-bottom:0}
+.svc:hover{background:#faf5ee}
+.svc small{font-size:.68rem;color:var(--mute)}
+.svc>svg{position:absolute;right:26px;top:26px;font-size:1.1rem}
+.svc h3{font-size:1.1rem;font-weight:700;margin:34px 0 10px}
+.svc p{font-size:.78rem;color:var(--mute);max-width:260px}
+.svc .go{position:absolute;right:20px;bottom:18px;display:grid;place-items:center;width:24px;height:24px;border:1px solid #d9cfbb;font-size:.7rem}
+
+/* projects */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.gal a{display:block}
+.pic{position:relative;aspect-ratio:1;overflow:hidden;background:#222}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal a:hover img{transform:scale(1.04)}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.4))}
+.tag{position:absolute;z-index:1;left:14px;top:14px;background:var(--nav);color:#fff;font-size:.56rem;font-weight:700;letter-spacing:.08em;padding:8px 12px;text-transform:uppercase}
+.pn{position:absolute;z-index:1;left:16px;bottom:14px;color:#fff;font-size:.68rem}
+.pa{position:absolute;z-index:1;right:14px;bottom:12px;display:grid;place-items:center;width:30px;height:30px;background:var(--gold);color:var(--ink)}
+.cp{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:8px}
+.cp b{font-family:var(--h);font-size:.95rem}
+.cp small{font-size:.66rem;color:var(--mute)}
+.note{font-size:.68rem;color:var(--mute);margin-top:30px}
+
+/* reviews */
+.dark{background:var(--navy);color:#fff}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.dark h2 span{color:#9aa1ab}
+.dark p.s{margin-top:34px;color:#aeb4bd;font-size:.82rem}
+.score{border-left:1px solid var(--line);padding-left:30px}
+.score big{font-family:var(--h);font-size:2.9rem;font-weight:500;line-height:1}
+.score big small{font-size:.9rem;color:#aeb4bd;font-weight:400}
+.score .st{color:var(--gold);letter-spacing:3px;font-size:.8rem;margin:8px 0 4px}
+.score p{font-size:.72rem;color:#aeb4bd}
+.score a{display:inline-flex;gap:6px;align-items:center;color:var(--gold);font-weight:700;font-size:.74rem;margin-top:22px}
+.track{overflow:hidden;margin:56px 0 0}
+.marq{display:flex;gap:16px;width:max-content;animation:slide 70s linear infinite}
+.track:hover .marq{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.rev{width:330px;flex:none;background:var(--card);border:1px solid var(--line);padding:22px 24px;display:flex;flex-direction:column;gap:14px}
+.rev header{position:static;background:0;border:0;display:flex;align-items:center;gap:12px}
+.rev i{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-style:normal;font-family:var(--h);font-size:.85rem}
+.rev header b{display:block;font-size:.8rem;line-height:1.2}
+.rev header small{font-size:.62rem;color:#8e95a0}
+.rev header svg{margin-left:auto;color:#8e95a0;font-size:.8rem}
+.rev .st{color:var(--gold);letter-spacing:2px;font-size:.75rem}
+.rev blockquote{font-size:.82rem;color:#dfe3e8;flex:1;min-height:92px}
+.rev footer{border-top:1px solid var(--line);padding-top:12px;font-size:.62rem;color:#8e95a0}
+.rbar{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:34px;padding-top:30px;font-size:.68rem;color:#8e95a0}
+
+/* why */
+.wg{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:50px}
+.why{border-top:1px solid var(--gold);padding-top:20px}
+.why svg{font-size:1.4rem;color:var(--gold);margin-bottom:16px}
+.why h3{font-size:1.05rem;margin-bottom:8px}
+.why p{font-size:.82rem;color:var(--mute)}
+
+/* contact */
+.cg{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:start}
+.cg>div>p{margin:28px 0 36px;color:#aeb4bd;font-size:.82rem}
+.info a{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);transition:.2s}
+.info a:first-child{border-top:1px solid var(--line)}
+.info a:hover{padding-left:8px}
+.info i{display:grid;place-items:center;width:32px;height:32px;border:1px solid var(--gold);color:var(--gold);flex:none}
+.info small{display:block;font-size:.62rem;color:#8e95a0}
+.info b{font-size:.78rem}
+.info .ar{margin-left:auto;color:#8e95a0;font-size:.75rem}
+form{background:#161b22;border:1px solid var(--line);padding:34px;display:grid;gap:16px}
+form h3{font-size:1.35rem;font-weight:700}
+form p{font-size:.75rem;color:#aeb4bd;margin-top:-10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:7px;font-size:.7rem;font-weight:700}
+input,textarea{font:inherit;font-size:.8rem;color:#fff;background:var(--navy);border:1px solid var(--line);padding:12px 14px}
+input::placeholder,textarea::placeholder{color:#6f7681}
+textarea{min-height:100px;resize:vertical}
+form .btn{justify-content:center;width:100%}
+form small{font-size:.62rem;color:#8e95a0}
+
+footer.main{background:var(--navy);color:#aeb4bd;border-top:1px solid var(--line);padding:56px 0 24px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;align-items:start}
+.fg p{margin-top:18px;font-family:var(--h);color:#c9ced5;font-size:.9rem;line-height:1.5}
+.fg h4{color:var(--gold);font-size:.68rem;letter-spacing:.06em;margin-bottom:16px}
+.fg li{font-size:.7rem;margin-bottom:10px}
+.fg a:hover{color:var(--gold2)}
+.fg .pin{display:flex;gap:10px;font-size:.68rem;align-items:flex-start}
+.fg .pin svg{color:var(--gold);margin-top:2px}
+.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);margin-top:46px;padding-top:20px;font-size:.65rem}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;display:grid;gap:10px}
+.fab a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:1.1rem;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+@media(max-width:900px){
+ section{padding:68px 0}
+ .about .grid,.cg{grid-template-columns:1fr;gap:50px}
+ .photo{margin-left:28px}
+ .sgrid{grid-template-columns:1fr 1fr}
+ .svc:nth-child(3n){border-right:1px solid #e0d6c3}.svc:nth-child(2n){border-right:0}
+ .svc:nth-child(n+4){border-bottom:1px solid #e0d6c3}.svc:nth-child(n+5){border-bottom:0}
+ .gal{grid-template-columns:1fr}
+ .wg{grid-template-columns:1fr 1fr}
+ .fg{grid-template-columns:1fr 1fr}
+ .burger{display:block}
+ nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--nav);flex-direction:column;align-items:flex-start;padding:20px 28px 28px;gap:18px}
+ nav ul.open{display:flex}
+ .loc,.scroll{display:none}
+ .hero::after{background:linear-gradient(90deg,rgba(20,24,29,.95),rgba(20,24,29,.7))}
+ .score{border-left:0;padding-left:0}
+}
+@media(max-width:560px){.sgrid,.wg,.two,.fg{grid-template-columns:1fr}.svc{border-right:0!important}.svc:nth-child(n+5){border-bottom:1px solid #e0d6c3}.svc:last-child{border-bottom:0}.rev{width:290px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marq{animation:none}.track{overflow-x:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="ar" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="rt" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="ck" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+ </defs>
+</svg>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#home"><i>A</i><span><b>ARUMUGAN</b><small>CONSTRUCTION</small></span></a>
+  <nav aria-label="Main">
+   <button class="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+   <ul id="menu">
+    <li><a href="#home">Home</a></li><li><a href="#about">About us</a></li><li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li>
+    <li><a class="q" href="#contact">Get a quote <svg><use href="#ar"/></svg></a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap">
+  <div class="eyebrow">Real estate development · Kumbakonam</div>
+  <h1>ARUMUGAN<em>CONSTRUCTION</em></h1>
+  <h2>Building your dreams.<br>Creating your future.</h2>
+  <p class="lead">From thoughtful planning to exceptional construction, we turn your vision into spaces built to last.</p>
+  <div class="cta">
+   <a class="btn gold" href="#projects">Explore our projects <svg><use href="#rt"/></svg></a>
+   <a class="btn ghost" href="#contact">Contact us <svg><use href="#ar"/></svg></a>
+  </div>
+  <div class="trust"><span class="st">★★★★★</span><span>Trusted by 170+ customers</span><hr><a href="#reviews">4.9 / 5 · 180 Google reviews <svg><use href="#ar"/></svg></a></div>
+ </div>
+ <span class="scroll">Scroll to explore</span>
+ <span class="loc">01 &nbsp; Kumbakonam, TN</span>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap grid">
+  <div>
+   <div class="label"><b>01</b> Our approach</div>
+   <h2>Building trust,<span>one foundation at a time.</span></h2>
+   <p class="a">ARUMUGAN CONSTRUCTION is a real estate development and construction company based in Kumbakonam, Tamil Nadu. From thoughtful planning to careful execution, the focus is on creating spaces built around people and made to last.</p>
+   <p class="m">Quality construction, professional project coordination, reliable engineering work, and considered finishing guide every project.</p>
+   <ul class="checks">
+    <li><svg><use href="#ck"/></svg>Thoughtful planning</li>
+    <li><svg><use href="#ck"/></svg>Quality finishing</li>
+    <li><svg><use href="#ck"/></svg>Reliable coordination</li>
+   </ul>
+   <a class="link" href="#services">Explore our services <svg><use href="#rt"/></svg></a>
+  </div>
+  <div class="photo">
+   <img src="images/site-works.jpg" alt="Illustrative construction site with engineers reviewing project plans">
+   <span class="v">Kumbakonam · Tamil Nadu</span>
+   <div class="cap"><i>A</i><span><b>Built around your vision</b><small>Illustrative construction image</small></span></div>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="label"><b>02</b> What we do</div>
+   <h2>From first sketch<span>to final detail.</span></h2></div>
+   <p>Practical expertise and attentive coordination for the spaces you want to bring to life.</p>
+  </div>
+  <div class="sgrid">
+   <a class="svc" href="#contact"><small>01</small><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><h3>Residential construction</h3><p>Thoughtfully planned homes, built with care from the first foundation to the finishing details.</p><span class="go"><svg><use href="#ar"/></svg></span></a>
+   <a class="svc" href="#contact"><small>02</small><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><h3>House planning &amp; design</h3><p>Practical planning that brings your ideas, site, and day-to-day needs into clear focus.</p><span class="go"><svg><use href="#ar"/></svg></span></a>
+   <a class="svc" href="#contact"><small>03</small><svg viewBox="0 0 24 24"><path d="M5 21V4h10v17M15 9h4v12M3 21h18M8 8h2M8 12h2M8 16h2"/></svg><h3>Building construction</h3><p>Coordinated building work with attention to workmanship, structure, and quality finishing.</p><span class="go"><svg><use href="#ar"/></svg></span></a>
+   <a class="svc" href="#contact"><small>04</small><svg viewBox="0 0 24 24"><path d="M3 9 12 4l9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg><h3>Real estate development</h3><p>A considered approach to developing useful, lasting spaces for people and communities.</p><span class="go"><svg><use href="#ar"/></svg></span></a>
+   <a class="svc" href="#contact"><small>05</small><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/></svg><h3>Construction consultation</h3><p>Clear guidance to help you make informed decisions at every stage of your project.</p><span class="go"><svg><use href="#ar"/></svg></span></a>
+   <a class="svc" href="#contact"><small>06</small><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="1"/><path d="M9 4h6v3H9zM9 13l2 2 4-4"/></svg><h3>Project management</h3><p>Thoughtful coordination of people, details, and progress from planning through handover.</p><span class="go"><svg><use href="#ar"/></svg></span></a>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="label"><b>03</b> Spaces &amp; structures</div>
+   <h2>Made to feel<span>like they belong.</span></h2></div>
+   <p>A glimpse of the residential, commercial, and building work we can help you plan.</p>
+  </div>
+  <p class="note" style="margin:22px 0 0">Illustrative images only — these are not photographs of completed ARUMUGAN CONSTRUCTION projects.</p>
+  <div class="gal">
+   <a href="#contact"><div class="pic"><img src="images/residential.jpg" alt="Illustrative contemporary South Indian residence with a shaded entrance and tropical garden"><span class="tag">Residential</span><span class="pn">01</span><span class="pa"><svg><use href="#ar"/></svg></span></div><div class="cp"><b>Homes made around you</b><small>Illustrative image</small></div></a>
+   <a href="#contact"><div class="pic"><img src="images/commercial.jpg" alt="Illustrative modern low-rise commercial building framed by palms"><span class="tag">Commercial</span><span class="pn">02</span><span class="pa"><svg><use href="#ar"/></svg></span></div><div class="cp"><b>Spaces for business</b><small>Illustrative image</small></div></a>
+   <a href="#contact"><div class="pic"><img src="images/site-works.jpg" alt="Illustrative building site with engineers reviewing plans in safety equipment"><span class="tag">Building works</span><span class="pn">03</span><span class="pa"><svg><use href="#ar"/></svg></span></div><div class="cp"><b>Care at every stage</b><small>Illustrative image</small></div></a>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="reviews">
+ <div class="wrap">
+  <div class="rhead">
+   <div><div class="label"><b>04</b> Words from our customers</div>
+   <h2>Real people.<span>Real experiences.</span></h2>
+   <p class="s">Customer satisfaction is the foundation of everything we build.</p></div>
+   <div class="score"><big>4.9<small> / 5.0</small></big><div class="st">★★★★★</div><p>180 Google reviews</p><a href="#contact">Have a project in mind? <svg><use href="#ar"/></svg></a></div>
+  </div>
+ </div>
+ <div class="track">
+  <div class="marq" id="marq" aria-label="Featured customer reviews">
+   <article class="rev"><header><i>S</i><span><b>Servalingam Sangaiyan</b><small>Google review</small></span><svg><use href="#ar"/></svg></header><div class="st">★★★★★</div><blockquote>“Best construction for quality works.”</blockquote><footer>a year ago</footer></article>
+   <article class="rev"><header><i>M</i><span><b>Mani Kandan</b><small>Google review</small></span><svg><use href="#ar"/></svg></header><div class="st">★★★★★</div><blockquote>“Excellent work by the team at Arumugam construction! From the initial planning stages to the final handover, their team was incredibly professional, responsive, and dedicated. The project was delivered on time and within budget. I strongly recommend them for your construction needs!”</blockquote><footer>6 months ago</footer></article>
+   <article class="rev"><header><i>S</i><span><b>Sandy's</b><small>Google review</small></span><svg><use href="#ar"/></svg></header><div class="st">★★★★★</div><blockquote>“Engineer is so work friendly nature. Quality well maintained throughout the project and nice teamwork... highly recommend for building homes.”</blockquote><footer>2 months ago</footer></article>
+   <article class="rev"><header><i>S</i><span><b>Sandy S</b><small>Google review</small></span><svg><use href="#ar"/></svg></header><div class="st">★★★★★</div><blockquote>“Nice coordination work by engineer.. Hustle free”</blockquote><footer>2 months ago</footer></article>
+   <article class="rev"><header><i>P</i><span><b>Palani V</b><small>Google review</small></span><svg><use href="#ar"/></svg></header><div class="st">★★★★★</div><blockquote>“Trusted construction and engineer. Flexible with client’s demand in all aspects. Well Planned execution and completion. Team performs the works as instructed and advised. Thanks a lot for the whole team and really appreciate for all your efforts towards the work.”</blockquote><footer>2 years ago</footer></article>
+   <article class="rev"><header><i>J</i><span><b>jeeva nand</b><small>Google review</small></span><svg><use href="#ar"/></svg></header><div class="st">★★★★★</div><blockquote>“I have heard only positive reviews about them on their Works. They carried their constructional work with more professional approach and mainly with the aesthetic sense.”</blockquote><footer>6 years ago</footer></article>
+   <article class="rev"><header><i>G</i><span><b>Gokul Raja</b><small>Google review</small></span><svg><use href="#ar"/></svg></header><div class="st">★★★★★</div><blockquote>“1of the best civil construction in Kumbakonam... Super smooth finishing work... Quality first class.... Your Dream is our achievement...”</blockquote><footer>4 years ago</footer></article>
+  </div>
+ </div>
+ <div class="wrap"><div class="rbar"><span>Featured customer reviews</span><a class="btn gold" href="#contact">Start a conversation <svg><use href="#rt"/></svg></a></div></div>
+</section>
+
+<section id="why">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="label"><b>05</b> Why Arumugan</div>
+   <h2>Good work starts<span>with good people.</span></h2></div>
+   <p>A dependable construction experience is built on the details, and the way people work together.</p>
+  </div>
+  <div class="wg">
+   <div class="why"><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"/></svg><h3>Quality first</h3><p>Careful attention to construction quality and finishing at every step.</p></div>
+   <div class="why"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg><h3>Customer satisfaction</h3><p>Your experience and priorities stay central to the work.</p></div>
+   <div class="why"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M15 14.5a5 5 0 0 1 6 5"/></svg><h3>Professional teamwork</h3><p>A coordinated, responsible approach to planning and execution.</p></div>
+   <div class="why"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Reliable service</h3><p>Dependable construction support from the first conversation onward.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="contact">
+ <div class="wrap cg">
+  <div>
+   <div class="label"><b>06</b> Let's build something</div>
+   <h2>Your next idea<span>starts here.</span></h2>
+   <p>Tell us what you have in mind. Let’s talk through the next step together.</p>
+   <div class="info">
+    <a href="tel:+919788968177"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></i><span><small>Call us</small><b>09788968177</b></span><svg class="ar"><use href="#ar"/></svg></a>
+    <a href="https://www.google.com/maps/search/?api=1&query=38A%2C%20Dr%20Besant%20Road%2C%20Anna%20Nagar%2C%20Kumbakonam%2C%20Tamil%20Nadu%20612001%2C%20India" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Visit us</small><b>38A, Dr Besant Road, Anna Nagar, Kumbakonam, Tamil Nadu 612001, India</b></span><svg class="ar"><use href="#ar"/></svg></a>
+    <a href="https://wa.me/919788968177" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/></svg></i><span><small>WhatsApp</small><b>Start a conversation</b></span><svg class="ar"><use href="#ar"/></svg></a>
+   </div>
+  </div>
+  <form id="enq">
+   <h3>Tell us about your project.</h3>
+   <p>Share a few details and continue in WhatsApp.</p>
+   <div class="two">
+    <label>Your name<input name="name" placeholder="Name" required autocomplete="name"></label>
+    <label>Phone number<input name="phone" type="tel" placeholder="Phone number" required autocomplete="tel"></label>
+   </div>
+   <label>Email address<input name="email" type="email" placeholder="you@example.com" autocomplete="email"></label>
+   <label>Your project<textarea name="msg" placeholder="What would you like to build?" required></textarea></label>
+   <button class="btn gold" type="submit">Continue in WhatsApp <svg><use href="#ar"/></svg></button>
+   <small>Your message opens in WhatsApp for you to review and send.</small>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="main">
+ <div class="wrap">
+  <div class="fg">
+   <div><a class="logo" href="#home"><i>A</i><span><b>ARUMUGAN</b><small>CONSTRUCTION</small></span></a><p>Building your dreams.<br>Creating your future.</p></div>
+   <div><h4>Explore</h4><ul><li><a href="#about">About us</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></div>
+   <div><h4>Get in touch</h4><ul><li><a href="tel:+919788968177">09788968177</a></li><li><a href="https://www.google.com/maps/search/?api=1&query=38A%2C%20Dr%20Besant%20Road%2C%20Anna%20Nagar%2C%20Kumbakonam%2C%20Tamil%20Nadu%20612001%2C%20India" target="_blank" rel="noopener">Kumbakonam, Tamil Nadu</a></li><li><a href="https://wa.me/919788968177" target="_blank" rel="noopener">WhatsApp us</a></li></ul></div>
+   <div><a class="pin" href="https://www.google.com/maps/search/?api=1&query=38A%2C%20Dr%20Besant%20Road%2C%20Anna%20Nagar%2C%20Kumbakonam%2C%20Tamil%20Nadu%20612001%2C%20India" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>38A, Dr Besant Road<br>Anna Nagar, Kumbakonam</span></a></div>
+  </div>
+  <div class="copy"><span>© 2026 ARUMUGAN CONSTRUCTION</span><span>Built with trust in Kumbakonam, Tamil Nadu.</span><a href="#home">Back to top ↗</a></div>
+ </div>
+</footer>
+
+<div class="fab">
+ <a href="#home" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+ <a href="https://wa.me/919788968177" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/></svg></a>
+</div>
+
+<script>
+const m=document.getElementById('marq');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){[...m.children].forEach(c=>m.appendChild(c.cloneNode(true)))}
+const b=document.querySelector('.burger'),u=document.getElementById('menu');
+b.addEventListener('click',()=>{const o=u.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+u.addEventListener('click',e=>{if(e.target.closest('a'))u.classList.remove('open')});
+document.getElementById('enq').addEventListener('submit',e=>{
+ e.preventDefault();const f=new FormData(e.target);
+ const t=`Hello ARUMUGAN CONSTRUCTION,\nName: ${f.get('name')}\nPhone: ${f.get('phone')}\nEmail: ${f.get('email')||'-'}\nProject: ${f.get('msg')}`;
+ window.open('https://wa.me/919788968177?text='+encodeURIComponent(t),'_blank');
+});
+</script>
+</body>
+</html>
